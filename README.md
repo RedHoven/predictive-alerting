@@ -182,10 +182,10 @@ python predictive_alerting.py --no-train
 
 Loads models from `artifacts/` and runs evaluation only. Window/horizon parameters are read from the saved metadata automatically.
 
-### Full argument reference
+###  Argument reference
 
 | Argument | Default | Description |
-||||
+|---|---|---|
 | `--dataset PATH` | `cloud-anomaly-dataset.csv` | Path to the CSV dataset |
 | `-W INT` | `50` | Context window size (timesteps) |
 | `-H INT` | `3` | Forecast horizon (timesteps ahead) |
@@ -198,8 +198,8 @@ Edit `MODELS_TO_TRAIN` at the top of `predictive_alerting.py`:
 
 ```python
 MODELS_TO_TRAIN = ["xgboost_windowed", "temporal_cnn"]  # train both
-MODELS_TO_TRAIN = ["xgboost_windowed"]                   # windowed XGBoost only
-MODELS_TO_TRAIN = []                                      # nothing (use --no-train)
+MODELS_TO_TRAIN = ["xgboost_windowed"]                  # windowed XGBoost only
+MODELS_TO_TRAIN = []                                    # nothing (use --no-train)
 ```
 
 
