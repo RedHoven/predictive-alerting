@@ -160,7 +160,7 @@ Key packages: `torch`, `xgboost`, `scikit-learn`, `pandas`, `numpy`.
 
 Download `cloud-anomaly-dataset.csv` and `artifacts/` from:
 
-> **[GCloud link — to be added]**
+> [Google Drive](https://drive.google.com/drive/folders/1qjOsbxhYEq7k0D-ft8Xnqi4fpOHkYMmU?usp=sharing)
 
 Place the file in the project root directory alongside `predictive_alerting.py`.
 
